@@ -107,6 +107,16 @@ Scene-based editing approach organizes videos into discrete segments making rear
 
 Branded templates maintain visual consistency across video libraries. Define branding elements once—colors, fonts, logo placement, intro/outro sequences—then every video automatically applies these elements. This consistency strengthens brand recognition while eliminating repetitive manual styling work.
 
+## **[videos.social](https://videos.social/?utm_source=okiie12-ai-social-media-video-tools&utm_medium=directory&utm_campaign=listing-wave-d)**
+Turn blogs, PDFs, and prompts into editable faceless videos.
+
+videos.social is for content marketers and social short-form: paste a blog, PDF, or prompt and get an editable script, storyboard, and voiceover instead of a locked one-shot regenerate.
+
+- **Best for:** creators and marketing teams who need long-form to short video without a reshoot.
+- **Start:** free first render; credit packs from $10; 1 credit = 1 render.
+
+One export is enough to judge the cut before buying.
+
 ## **[Wisecut](https://www.wisecut.video)**
 
 Automatic silence and pause removal with intelligent reframing keeping subjects centered automatically.
